@@ -3,7 +3,7 @@ var bodyparser = require('body-parser');
 var mysql = require('mysql');
 var util = require('util');
 var session = require('express-session');
-require('dotenv').config();
+
 
 var conn = mysql.createConnection({
     host: 'bnzmno5nsneuyhqbtlav-mysql.services.clever-cloud.com',
@@ -57,4 +57,4 @@ app.post("/login_process", async function (req, res) {
     }
 })
 
-app.listen(process.env.PORT || 1000);
+app.listen(1000);
