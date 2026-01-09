@@ -6,10 +6,10 @@ var session = require('express-session');
 
 
 var conn = mysql.createConnection({
-    host: 'bnzmno5nsneuyhqbtlav-mysql.services.clever-cloud.com',
-    user: 'u7gtcld6fzahhgug',
-    password: 'mHLtagk2bJs5o523lkZh',
-    database: 'bnzmno5nsneuyhqbtlav',
+    host: 'bcvwqtmo5bdzgjnstzzt-mysql.services.clever-cloud.com',
+    user: 'ufvmyalqfdmybybn',
+    password: 'hNr0CchJInN7nCilok2i',
+    database: 'bcvwqtmo5bdzgjnstzzt',
     port: "3306"
 });
 
